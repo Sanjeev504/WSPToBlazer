@@ -1,0 +1,36 @@
+[DESCRIPTION]
+SYSTEM=ASC
+DEPLOY=ASC ONLY
+
+Lookup template used by contacts.wsp to select an agency contact.
+[END DESCRIPTION]
+
+[SPECS]
+TITLE=Pick Agency Contact
+BANNER=N
+BOX=N
+NODEL=Y
+NOSAVE=Y
+LISTSQL=GETSECTION
+LISTONLY=Y
+[END SPECS]
+
+[GETSECTION]
+EVALSQL:
+select contact_id,
+       description,
+       name,
+       email
+from dbo.contacts
+where contact_type = 'Agency'
+  and status = 'Active'
+order by description, name
+[END GETSECTION]
+
+[LIST_HTML]
+<TR>
+  <TD><A HREF="javascript:setContact('*CONTACT_ID*','*NAME*')">*NAME*</A></TD>
+  <TD>*DESCRIPTION*</TD>
+  <TD>*EMAIL*</TD>
+</TR>
+[END LIST_HTML]

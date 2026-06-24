@@ -1,0 +1,7 @@
+@import url("../wwwroot/css/site.css");
+
+.contacts-grid {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}

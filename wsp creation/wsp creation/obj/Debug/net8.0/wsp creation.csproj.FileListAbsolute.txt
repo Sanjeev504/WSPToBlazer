@@ -1,0 +1,51 @@
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\web.config
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.staticwebassets.runtime.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.exe
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.deps.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.runtimeconfig.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.dll
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\bin\Debug\net8.0\wsp creation.pdb
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.GeneratedMSBuildEditorConfig.editorconfig
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.AssemblyInfoInputs.cache
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.AssemblyInfo.cs
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.csproj.CoreCompileInputs.cache
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.MvcApplicationPartsAssemblyInfo.cache
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.sourcelink.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets.build.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets.development.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.wsp creation.Microsoft.AspNetCore.StaticWebAssets.props
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.build.wsp creation.props
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.wsp creation.props
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.wsp creation.props
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\staticwebassets.pack.json
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\scopedcss\bundle\wsp creation.styles.css
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.dll
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\refint\wsp creation.dll
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.pdb
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\wsp creation.genruntimeconfig.cache
+C:\ankita\projects\GenAI Initiative\Agent Development\wsp creation\obj\Debug\net8.0\ref\wsp creation.dll
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\web.config
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.staticwebassets.runtime.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.exe
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.deps.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.runtimeconfig.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.dll
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\bin\Debug\net8.0\wsp creation.pdb
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.AssemblyInfoInputs.cache
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.AssemblyInfo.cs
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.csproj.CoreCompileInputs.cache
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.wsp creation.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.build.wsp creation.props
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.wsp creation.props
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.wsp creation.props
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\scopedcss\bundle\wsp creation.styles.css
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.dll
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\refint\wsp creation.dll
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.pdb
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\wsp creation.genruntimeconfig.cache
+C:\Users\SanjeevKumarGandam\Downloads\wsp creation\wsp creation\obj\Debug\net8.0\ref\wsp creation.dll

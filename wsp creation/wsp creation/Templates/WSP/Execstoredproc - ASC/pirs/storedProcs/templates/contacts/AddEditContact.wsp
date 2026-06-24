@@ -1,0 +1,147 @@
+[DESCRIPTION]
+SYSTEM=ASC
+DEPLOY=ASC ONLY
+
+Draws the Add/Edit Contact page for ASC contacts.
+[END DESCRIPTION]
+
+[HISTORY]
+06/18/2026-CODEX-Created runnable migration reference for contact maintenance.
+[END HISTORY]
+
+[SPECS]
+TITLE=Add/Edit Contact
+BANNER=N
+BOX=N
+NODEL=Y
+NOSAVE=N
+NORESET=N
+DATABASE=D
+DEBUG=N
+BEAN=P
+SHOWALLFIELDS=Y
+GETSQL=GETSECTION
+SAVESQL=SAVESECTION
+REDIRECT=GETSECTION
+[END SPECS]
+
+[GETSECTION]
+EVALSQL:
+select contact_id,
+       description,
+       name,
+       company,
+       email,
+       phone,
+       contact_type,
+       status,
+       is_editable
+from dbo.contacts
+where contact_id = $CONTACTID
+[END GETSECTION]
+
+[SAVESECTION]
+EVALSQL:
+if exists (select 1 from dbo.contacts where contact_id = $CONTACTID)
+begin
+    update dbo.contacts
+       set description = '$DESCRIPTION',
+           name = '$NAME',
+           company = '$COMPANY',
+           email = '$EMAIL',
+           phone = '$PHONE',
+           contact_type = '$CONTACTTYPE',
+           status = '$STATUS',
+           is_editable = '$ISEDITABLE',
+           last_updated = getdate()
+     where contact_id = $CONTACTID
+end
+else
+begin
+    insert into dbo.contacts
+        (description, name, company, email, phone, contact_type, status, is_editable, last_updated)
+    values
+        ('$DESCRIPTION', '$NAME', '$COMPANY', '$EMAIL', '$PHONE', '$CONTACTTYPE', '$STATUS', '$ISEDITABLE', getdate())
+end
+[END SAVESECTION]
+
+[FIELD]
+NAME=DESCRIPTION
+TYPE=TEXT
+LABEL=Description
+REQUIRED=Y
+MAXLENGTH=40
+PARAMSAFE=length=40
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=NAME
+TYPE=TEXT
+LABEL=Name
+REQUIRED=Y
+MAXLENGTH=60
+PARAMSAFE=length=60
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=COMPANY
+TYPE=TEXT
+LABEL=Company
+MAXLENGTH=60
+PARAMSAFE=length=60
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=EMAIL
+TYPE=TEXT
+LABEL=Email
+REQUIRED=Y
+MAXLENGTH=80
+PARAMSAFE=length=80
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=PHONE
+TYPE=TEXT
+LABEL=Phone
+MAXLENGTH=20
+PARAMSAFE=length=20
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=CONTACTTYPE
+TYPE=DROPDOWN
+LABEL=Contact Type
+LISTVALUES=Agency|Billing|Policy Chain|Producer
+PARAMSAFE=length=20
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=STATUS
+TYPE=DROPDOWN
+LABEL=Status
+LISTVALUES=Active|Locked|Inactive
+PARAMSAFE=length=20
+PARAMSAFETYPE=ALPHANUMERIC
+[END FIELD]
+
+[FIELD]
+NAME=ISEDITABLE
+TYPE=CHECKBOX
+LABEL=Editable
+PARAMSAFE=length=1
+PARAMSAFETYPE=NUMERIC
+[END FIELD]
+
+[PARAMETER]
+NAME=CONTACTID
+TYPE=HIDDEN
+PARAMSAFE=length=15
+PARAMSAFETYPE=NUMERIC
+[END PARAMETER]

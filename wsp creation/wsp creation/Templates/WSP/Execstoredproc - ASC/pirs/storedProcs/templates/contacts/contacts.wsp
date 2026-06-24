@@ -1,0 +1,132 @@
+[DESCRIPTION]
+SYSTEM=ASC
+DEPLOY=ASC ONLY
+
+Draws the contacts tab for the policy center on the ASC.
+[END DESCRIPTION]
+
+[HISTORY]
+06/18/2026-CODEX-Created runnable migration reference based on legacy contacts.wsp screenshots.
+06/18/2026-CODEX-Added Add/Edit link, delete action, editable flag, and server-generated HTML rows.
+[END HISTORY]
+
+[SPECS]
+TITLE=Contacts Add/Edit
+BANNER=N
+BOX=N
+NODEL=Y
+NOSAVE=Y
+NORESET=Y
+DATABASE=D
+DEBUG=N
+BEAN=P
+SHOWALLFIELDS=Y
+LISTSQL=GETSECTION
+LISTBREAK=LIST_DESCRIP
+LISTBREAKCOLUMNS=2
+SUBLIST=CONTACTSLIST
+LISTONLY=N
+LISTCOUNTER=N
+LISTWIDTH=100%
+DELETESQL=up_contacts_deleteContact
+REDIRECT=GETSECTION
+[END SPECS]
+
+[REDIRECT_SECTION]
+EVALSQL:
+declare @ret varchar(8000),
+        @message varchar(8000)
+
+select @ret = '', @message = ''
+
+exec up_asc_isValidRequest $USERID, '$SESSIONID', '$ASCAGENCY', '', @ret output, @message output
+
+if @ret <> ''
+begin
+    select @ret as REDIRECT, @message as MESSAGE
+end
+[END REDIRECT_SECTION]
+
+[GETSECTION]
+EVALSQL:
+select c.description as LIST_DESCRIP,
+       c.contact_id as CONTACTID,
+       c.name,
+       c.company,
+       c.email,
+       c.phone,
+       c.contact_type,
+       c.status,
+       c.is_editable,
+       c.last_updated
+from dbo.contacts c
+where c.status <> 'INACTIVE'
+order by c.description, c.name
+[END GETSECTION]
+
+[LISTHTML_HEADER]
+<TR>
+  <TH>Description</TH>
+  <TH>Name</TH>
+  <TH>Company</TH>
+  <TH>Email</TH>
+  <TH>Phone</TH>
+  <TH>Type</TH>
+  <TH>Status</TH>
+  <TH>Updated</TH>
+  <TH>Action</TH>
+</TR>
+[END LISTHTML_HEADER]
+
+[LIST_HTML]
+<TR>
+  <TD VALIGN=TOP CLASS="GTrsmallLabel" WIDTH="20%">*DESCRIPTION*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*NAME*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*COMPANY*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall"><A HREF="mailto:*EMAIL*">*EMAIL*</A></TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*PHONE*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*CONTACT_TYPE*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*STATUS*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">*LAST_UPDATED*</TD>
+  <TD VALIGN=TOP CLASS="GTrsmall">
+    <A HREF="javascript:openWsp('AddEditContact.wsp?CONTACTID=*CONTACTID*')">Edit</A>
+    <A HREF="javascript:deleteContact('*CONTACTID*')">Delete</A>
+  </TD>
+</TR>
+[END LIST_HTML]
+
+[PARAMETER]
+NAME=SELECTEDVALUE
+TYPE=HIDDEN
+VALUE=$SQLFIELDVALUE
+PARAMSAFE=length=10
+PARAMSAFETYPE=ALPHANUMERIC
+[END PARAMETER]
+
+[PARAMETER]
+NAME=TYPE
+TYPE=HIDDEN
+PARAMSAFE=length=10
+PARAMSAFETYPE=ALPHANUMERIC
+[END PARAMETER]
+
+[PARAMETER]
+NAME=CHANGETYPE
+TYPE=HIDDEN
+PARAMSAFE=length=10
+PARAMSAFETYPE=ALPHANUMERIC
+[END PARAMETER]
+
+[PARAMETER]
+NAME=OLDCONTACTID
+TYPE=HIDDEN
+PARAMSAFE=length=15
+PARAMSAFETYPE=NUMERIC
+[END PARAMETER]
+
+[PARAMETER]
+NAME=CONTACTID
+TYPE=HIDDEN
+PARAMSAFE=length=15
+PARAMSAFETYPE=NUMERIC
+[END PARAMETER]
